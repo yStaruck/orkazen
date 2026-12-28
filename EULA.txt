@@ -1,24 +1,24 @@
-Contrato de uso do Orquestra
+Contrato de uso do Orkazen
 Versão 1.0, dezembro de 2026. Titular: yStaruck.
 
-Ao instalar ou usar o Orquestra, você concorda com estes termos. Se não concordar, não instale.
+Ao instalar ou usar o Orkazen, você concorda com estes termos. Se não concordar, não instale.
 
 1. O que você pode fazer
-Instalar e usar o Orquestra de graça, em casa ou no trabalho, em quantos computadores quiser.
+Instalar e usar o Orkazen de graça, em casa ou no trabalho, em quantos computadores quiser.
 O que você cria com ele é seu.
 
 2. O que não é permitido
 Redistribuir, hospedar, revender ou alugar o instalador ou os arquivos do programa. Modificar o
 programa ou tentar extrair o código-fonte, exceto no que a lei brasileira permitir. A fonte oficial
-é a página de Releases em github.com/yStaruck/orquestra.
+é a página de Releases em github.com/yStaruck/orkazen.
 
 3. Agentes e contas de terceiros
-O Orquestra chama programas que você instalou, como Claude Code e Codex, com as suas contas. Eles
+O Orkazen chama programas que você instalou, como Claude Code e Codex, com as suas contas. Eles
 enviam aos respectivos provedores o que leem do projeto e podem cobrar ou consumir a sua cota. Valem
 os termos de cada provedor.
 
 4. Dados
-O Orquestra não tem conta, telemetria nem servidor próprio. O histórico fica no seu computador.
+O Orkazen não tem conta, telemetria nem servidor próprio. O histórico fica no seu computador.
 Ao abrir, ele consulta a página pública de versões no GitHub, sem enviar dados seus. Dá para
 desligar em Preferências, Geral.
 

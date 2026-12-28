@@ -4,18 +4,18 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/vitrine/m-titulo-pt-dark.svg">
   <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-titulo-pt-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/vitrine/titulo-pt-dark.svg">
-  <img src="docs/img/vitrine/titulo-pt-light.svg" alt="Orquestra. Vários agentes de código. Você decide o que entra." width="830">
+  <img src="docs/img/vitrine/titulo-pt-light.svg" alt="Orkazen. Vários agentes de código. Você decide o que entra." width="830">
 </picture>
 
 Claude, Codex e modelos do seu PC no mesmo projeto, com as contas que você já tem.
 
-<a href="https://github.com/yStaruck/orquestra/releases/latest"><img src="docs/img/vitrine/baixar-pt.svg" alt="Baixar para Windows" height="58"></a>
+<a href="https://github.com/yStaruck/orkazen/releases/latest"><img src="docs/img/vitrine/baixar-pt.svg" alt="Baixar para Windows" height="58"></a>
 
 Prévia gratuita · Windows 10 e 11 · sem cadastro · [English](README.en.md)
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-inicio.webp">
-  <img src="docs/img/vitrine/inicio.webp" alt="Tela inicial do Orquestra no tema azul: projetos recentes à esquerda e três caminhos no centro, conversar sobre um projeto, nova tarefa e dividir entre agentes." width="100%">
+  <img src="docs/img/vitrine/inicio.webp" alt="Tela inicial do Orkazen no tema azul: projetos recentes à esquerda e três caminhos no centro, conversar sobre um projeto, nova tarefa e dividir entre agentes." width="100%">
 </picture>
 
 </div>
@@ -67,7 +67,7 @@ Cada conta tem login e cota próprios. Quando uma acaba, o app oferece outra, e 
 
 ## Com a sua cor
 
-São sete temas e quatro cores de destaque. Aqui, a mesma tela em Orquestra, Aurora, Âmbar, Nebulosa e Marfim.
+São sete temas e quatro cores de destaque. Aqui, a mesma tela em Orkazen, Aurora, Âmbar, Nebulosa e Marfim.
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-temas.webp">
@@ -98,7 +98,9 @@ São sete temas e quatro cores de destaque. Aqui, a mesma tela em Orquestra, Aur
 
 ## Instale
 
-1. **Baixe** o instalador em [Releases](https://github.com/yStaruck/orquestra/releases/latest). Ele não pede administrador.
+O Orkazen se chamava Orquestra. A versão 0.5.0 ainda mostra o nome antigo, e a próxima já vem com o novo.
+
+1. **Baixe** o instalador em [Releases](https://github.com/yStaruck/orkazen/releases/latest). Ele não pede administrador.
 2. **Confira** o SHA-256 publicado com ele e abra. O instalador ainda não tem assinatura digital, então o Windows pode avisar.
 3. **Conecte** um agente: Claude Code, Codex, Antigravity ou um modelo local pelo Ollama. Para mudar código, instale também o Git.
 
@@ -111,6 +113,6 @@ São sete temas e quatro cores de destaque. Aqui, a mesma tela em Orquestra, Aur
 
 <div align="center">
 
-[Relatar um problema](https://github.com/yStaruck/orquestra/issues) · [Versões](https://github.com/yStaruck/orquestra/releases) · [Contrato de uso](EULA.txt)
+[Relatar um problema](https://github.com/yStaruck/orkazen/issues) · [Versões](https://github.com/yStaruck/orkazen/releases) · [Contrato de uso](EULA.txt)
 
 </div>

@@ -4,18 +4,18 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/vitrine/m-titulo-en-dark.svg">
   <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-titulo-en-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/vitrine/titulo-en-dark.svg">
-  <img src="docs/img/vitrine/titulo-en-light.svg" alt="Orquestra. Many coding agents. You decide what gets in." width="830">
+  <img src="docs/img/vitrine/titulo-en-light.svg" alt="Orkazen. Many coding agents. You decide what gets in." width="830">
 </picture>
 
 Claude, Codex and models on your own PC in one project, using the accounts you already have.
 
-<a href="https://github.com/yStaruck/orquestra/releases/latest"><img src="docs/img/vitrine/baixar-en.svg" alt="Download for Windows" height="58"></a>
+<a href="https://github.com/yStaruck/orkazen/releases/latest"><img src="docs/img/vitrine/baixar-en.svg" alt="Download for Windows" height="58"></a>
 
 Free preview · Windows 10 and 11 · interface in Portuguese · [Português](README.md)
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-inicio.webp">
-  <img src="docs/img/vitrine/inicio.webp" alt="Orquestra home screen in the blue theme: recent projects on the left and three paths in the center, talk about a project, new task and split between agents." width="100%">
+  <img src="docs/img/vitrine/inicio.webp" alt="Orkazen home screen in the blue theme: recent projects on the left and three paths in the center, talk about a project, new task and split between agents." width="100%">
 </picture>
 
 </div>
@@ -67,7 +67,7 @@ Each account has its own login and quota. When one runs out, the app offers anot
 
 ## In your color
 
-There are seven themes and four accent colors. Here is the same screen in Orquestra, Aurora, Âmbar, Nebulosa and Marfim.
+There are seven themes and four accent colors. Here is the same screen in Orkazen, Aurora, Âmbar, Nebulosa and Marfim.
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-temas.webp">
@@ -98,7 +98,9 @@ There are seven themes and four accent colors. Here is the same screen in Orques
 
 ## Install
 
-1. **Download** the installer from [Releases](https://github.com/yStaruck/orquestra/releases/latest). It does not ask for administrator rights.
+Orkazen used to be called Orquestra. Version 0.5.0 still shows the old name; the next one has the new name.
+
+1. **Download** the installer from [Releases](https://github.com/yStaruck/orkazen/releases/latest). It does not ask for administrator rights.
 2. **Check** the SHA-256 published with it, then open it. The installer is not digitally signed yet, so Windows may warn you.
 3. **Connect** an agent: Claude Code, Codex, Antigravity or a local model through Ollama. To change code, install Git too.
 
@@ -111,6 +113,6 @@ There are seven themes and four accent colors. Here is the same screen in Orques
 
 <div align="center">
 
-[Report a problem](https://github.com/yStaruck/orquestra/issues) · [Releases](https://github.com/yStaruck/orquestra/releases) · [Terms of use](EULA.txt)
+[Report a problem](https://github.com/yStaruck/orkazen/issues) · [Releases](https://github.com/yStaruck/orkazen/releases) · [Terms of use](EULA.txt)
 
 </div>
