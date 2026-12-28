@@ -22,7 +22,7 @@ Free preview · Windows 10 and 11 · interface in Portuguese · [Português](REA
 
 ## Ask, then open it
 
-In **Construir** (build mode), the agent creates the files in your project and the page shows up next to the conversation. If something fails, **Pedir conserto** writes the fix request for you, and **Desfazer** puts everything back.
+In **Construir** (build mode), the agent creates the files in your project and the page shows up next to the conversation. If something fails, **Pedir conserto** writes the fix request for you, and **Desfazer** puts everything back. Projects with their own dev server, such as Vite, run right there with one click, after the app shows you the command.
 
 This shop system came out of **a single request**, in 9 minutes, with Claude: checkout, stock, customers, reports, spreadsheet and backup. [Download it and open it in your browser](docs/exemplos/loja.html).
 

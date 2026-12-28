@@ -22,7 +22,7 @@ Prévia gratuita · Windows 10 e 11 · sem cadastro · [English](README.en.md)
 
 ## Peça e abra pronto
 
-Em **Construir**, o agente cria os arquivos no projeto e a página aparece ao lado da conversa. Se algo falhar, **Pedir conserto** já escreve o pedido, e **Desfazer** volta tudo ao que era.
+Em **Construir**, o agente cria os arquivos no projeto e a página aparece ao lado da conversa. Se algo falhar, **Pedir conserto** já escreve o pedido, e **Desfazer** volta tudo ao que era. Projetos com servidor próprio, como Vite, rodam ali mesmo com **Ligar o projeto**, depois de mostrar o comando.
 
 Este sistema de loja saiu de **um único pedido**, em 9 minutos, com o Claude: caixa, estoque, clientes, relatórios, planilha e backup. [Baixe e abra no navegador](docs/exemplos/loja.html).
 
