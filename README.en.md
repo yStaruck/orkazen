@@ -20,6 +20,17 @@ Free preview · Windows 10 and 11 · interface in Portuguese · [Português](REA
 
 </div>
 
+## Ask, then open it
+
+In **Construir** (build mode), the agent creates the files in your project and the page shows up next to the conversation. If something fails, **Pedir conserto** writes the fix request for you, and **Desfazer** puts everything back.
+
+This shop system came out of **a single request**, in 9 minutes, with Claude: checkout, stock, customers, reports, spreadsheet and backup. [Download it and open it in your browser](docs/exemplos/loja.html).
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-construir.webp">
+  <img src="docs/img/vitrine/construir.webp" alt="Build mode: on the left, a request for a clothing shop system and buttons to view, open or undo; on the right, the finished system with sales, charts and stock." width="100%">
+</picture>
+
 ## Ask a team
 
 Each agent reads the project and answers its own part, side by side. The **Maestro** splits the request, and `@Name` calls just one.
@@ -81,24 +92,23 @@ There are seven themes and four accent colors. Here is the same screen in Orkaze
 - **Several tasks:** up to six at once, to compare and keep the best.
 - **Other agents:** add the ones that speak ACP, such as Gemini CLI, OpenCode or Goose.
 - **Offline:** talk to a model that runs on your PC.
-- **Automations:** a read-only request that repeats at the time you choose.
+- **Automations:** a read-only request at the time you choose, or when a PR opens or a test fails on GitHub.
+- **Saved tasks:** close the app and pick up where you left off.
 - **From your phone:** follow and start tasks in the browser. It is off by default and requires pairing.
 - **Over MCP:** Claude Code and Codex, opened outside the app, can consult your team, read-only.
 - **Keyboard:** **Ctrl + K** searches everything, **Ctrl + N** starts a task. There is a built-in terminal.
 
 | Agent | What it does here |
 | --- | --- |
-| Claude Code and Codex | read in the conversation and write in the task copy |
+| Claude Code and Codex | read, build in the project and work in separate copies |
 | ACP agents | write in the task copy |
-| Antigravity | reads the project and plans |
+| Antigravity and local models | read or answer, and the app saves the files they write; with Qwen 3.5 9B, the app's own agent handles small requests and, in **No PC** (on this PC), tidies your folders with your approval for each change |
 | OpenCode | reads the project with a model on your PC |
 | GitHub Copilot and Aider | answer the text or code you send |
 
 </details>
 
 ## Install
-
-Orkazen used to be called Orquestra. Version 0.5.0 still shows the old name; the next one has the new name.
 
 1. **Download** the installer from [Releases](https://github.com/yStaruck/orkazen/releases/latest). It does not ask for administrator rights.
 2. **Check** the SHA-256 published with it, then open it. The installer is not digitally signed yet, so Windows may warn you.
@@ -107,7 +117,7 @@ Orkazen used to be called Orquestra. Version 0.5.0 still shows the old name; the
 ## Before you use it
 
 - **This is a preview.** Tasks and goals were tested with real Claude and Codex accounts on small projects. ACP agents only with a simulated one, and several accounts without a second real one. Run your project's tests before you accept.
-- **A Git copy is not a sandbox.** Agents run with your Windows account. Use it on projects you trust.
+- **A Git copy is not a sandbox**, and in build mode the agent writes straight into the project folder. Agents run with your Windows account. Use it on projects you trust.
 - **External agents send data** to their providers and may charge you. The app history stays on your PC. To continue a conversation, Claude and Codex also save the session there; turn it off under **Preferências → Agentes**.
 - **The app does not read or show your passwords.** You sign in with each agent's official tool. There is no telemetry: on start, it only checks GitHub for a new version.
 

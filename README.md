@@ -20,6 +20,17 @@ Prévia gratuita · Windows 10 e 11 · sem cadastro · [English](README.en.md)
 
 </div>
 
+## Peça e abra pronto
+
+Em **Construir**, o agente cria os arquivos no projeto e a página aparece ao lado da conversa. Se algo falhar, **Pedir conserto** já escreve o pedido, e **Desfazer** volta tudo ao que era.
+
+Este sistema de loja saiu de **um único pedido**, em 9 minutos, com o Claude: caixa, estoque, clientes, relatórios, planilha e backup. [Baixe e abra no navegador](docs/exemplos/loja.html).
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-construir.webp">
+  <img src="docs/img/vitrine/construir.webp" alt="Construir no tema Grafite: à esquerda, o pedido de um sistema para loja de roupas e os botões Ver, Abrir, Abrir pasta e Desfazer; à direita, o sistema pronto, com vendas, gráficos e estoque." width="100%">
+</picture>
+
 ## Pergunte a uma equipe
 
 Cada agente lê o projeto e responde na sua parte, lado a lado. O **Maestro** divide o pedido, e `@Nome` chama só um.
@@ -80,25 +91,24 @@ São sete temas e quatro cores de destaque. Aqui, a mesma tela em Orkazen, Auror
 - **Conversa contínua:** no pedido seguinte, Claude e Codex lembram do que já foi dito na tarefa.
 - **Várias tarefas:** até seis ao mesmo tempo, para comparar e ficar com a melhor.
 - **Outros agentes:** adicione os que falam ACP, como Gemini CLI, OpenCode ou Goose.
-- **Sem internet:** converse com um modelo que roda no seu PC.
-- **Automações:** um pedido de leitura que se repete no horário escolhido.
+- **Sem internet:** converse e construa com um modelo que roda no seu PC.
+- **Automações:** um pedido de leitura no horário escolhido, ou quando um PR abrir ou um teste falhar no GitHub.
+- **Tarefas guardadas:** feche o app e continue de onde parou.
 - **Do celular:** acompanhe e comece tarefas pelo navegador. Vem desligado e exige pareamento.
 - **Por MCP:** Claude Code e Codex, abertos fora do app, consultam a sua equipe, só para leitura.
 - **Teclado:** **Ctrl + K** busca em tudo, **Ctrl + N** começa uma tarefa. Há um terminal próprio.
 
 | Agente | O que faz aqui |
 | --- | --- |
-| Claude Code e Codex | leem na conversa e escrevem na cópia da tarefa |
+| Claude Code e Codex | leem, constroem no projeto e trabalham em cópias separadas |
 | Agentes ACP | escrevem na cópia da tarefa |
-| Antigravity | lê o projeto e planeja |
+| Antigravity e modelo local | leem ou respondem, e o app grava os arquivos que eles escrevem; com o Qwen 3.5 9B, um agente do próprio app cuida de pedidos pequenos e, em **No PC**, organiza suas pastas, com um clique seu por mudança |
 | OpenCode | lê o projeto com um modelo do seu PC |
 | GitHub Copilot e Aider | respondem ao texto ou código que você envia |
 
 </details>
 
 ## Instale
-
-O Orkazen se chamava Orquestra. A versão 0.5.0 ainda mostra o nome antigo, e a próxima já vem com o novo.
 
 1. **Baixe** o instalador em [Releases](https://github.com/yStaruck/orkazen/releases/latest). Ele não pede administrador.
 2. **Confira** o SHA-256 publicado com ele e abra. O instalador ainda não tem assinatura digital, então o Windows pode avisar.
@@ -107,7 +117,7 @@ O Orkazen se chamava Orquestra. A versão 0.5.0 ainda mostra o nome antigo, e a 
 ## Antes de usar
 
 - **É uma prévia.** Tarefas e metas foram testadas com Claude e Codex reais em projetos pequenos. Agentes ACP, só com um agente simulado, e várias contas, sem uma segunda conta real. Rode os testes do seu projeto antes de aceitar.
-- **A cópia Git não é uma sandbox.** Os agentes rodam com a sua conta do Windows. Use em projetos de confiança.
+- **A cópia Git não é uma sandbox**, e em Construir o agente escreve direto na pasta do projeto. Os agentes rodam com a sua conta do Windows. Use em projetos de confiança.
 - **Agentes externos enviam dados** aos provedores deles e podem cobrar. O histórico do app fica no seu PC. Para continuar a conversa, o Claude e o Codex também gravam a sessão nele; dá para desligar em **Preferências → Agentes**.
 - **O app não lê nem mostra suas senhas.** O login é na ferramenta oficial de cada agente. Não há telemetria: ao abrir, ele só consulta no GitHub se há versão nova.
 
