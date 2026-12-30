@@ -4,10 +4,11 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/vitrine/m-titulo-en-dark.svg">
   <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-titulo-en-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/vitrine/titulo-en-dark.svg">
-  <img src="docs/img/vitrine/titulo-en-light.svg" alt="Orkazen. Many coding agents. You decide what gets in." width="830">
+  <img src="docs/img/vitrine/titulo-en-light.svg" alt="Orkazen. Your team of agents in one conversation." width="830">
 </picture>
 
-Claude, Codex and models on your own PC in one project, using the accounts you already have.
+They build, check each other and keep watch. You are in charge.<br>
+Works with Claude, Codex and free models on your own PC, even with no subscription at all.
 
 <a href="https://github.com/yStaruck/orkazen/releases/latest"><img src="docs/img/vitrine/baixar-en.svg" alt="Download for Windows" height="58"></a>
 
@@ -15,29 +16,42 @@ Free preview · Windows 10 and 11 · interface in Portuguese · [Português](REA
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-inicio.webp">
-  <img src="docs/img/vitrine/inicio.webp" alt="Orkazen home screen in the blue theme: recent projects on the left and three paths in the center, talk about a project, new task and split between agents." width="100%">
+  <img src="docs/img/vitrine/inicio.webp" alt="Orkazen home screen in the plum Nebulosa theme: recent projects on the left and three paths in the center, talk to the team, new task and split between agents." width="100%">
 </picture>
 
 </div>
 
+## A group where not everyone talks
+
+Build a team and write as in any chat. Whoever knows the subject answers, one agent hands over to another, and each has a face, a name and a colour. When one **disagrees**, you see why and you decide. `@Name` calls one, `@todos` calls everyone.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-equipe.webp">
+  <img src="docs/img/vitrine/equipe.webp" alt="Group chat in the blue theme: Código fixes a sum and hands over; Revisor disagrees, with buttons to ask for a fix or keep it. On the right, accounts and watchers." width="100%">
+</picture>
+
+## Someone on watch, spending no tokens
+
+Write, in Portuguese, **"avise se meusite.com cair"** (tell me if my site goes down). The **Vigia** (watcher) follows sites, pages, feeds, files, logs and tests without using AI. When something changes, it tells you. If you want, the model on your PC sums it up for free or a teammate drafts the answer. It never sends anything.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-vigia.webp">
+  <img src="docs/img/vitrine/vigia.webp" alt="Watcher in the green Aurora theme: the shop reviews page changed, and the local model sums it up and drafts a reply to the customer." width="100%">
+</picture>
+
+## Talk to the team
+
+Dictate a message or press **Ligar** (call) and talk, in Portuguese. Answers are read aloud, each teammate in its own tone, and you can interrupt. Transcription runs on your computer and the audio never leaves it.
+
 ## Ask, then open it
 
-In **Construir** (build mode), the agent creates the files in your project and the page shows up next to the conversation. If something fails, **Pedir conserto** writes the fix request for you, and **Desfazer** puts everything back. Projects with their own dev server, such as Vite, run right there with one click, after the app shows you the command.
+In **Construir** (build mode), the agent creates the files in your project and the page shows up next to the conversation. If something fails, **Pedir conserto** writes the fix request for you, and **Desfazer** puts everything back.
 
 This shop system came out of **a single request**, in 9 minutes, with Claude: checkout, stock, customers, reports, spreadsheet and backup. [Download it and open it in your browser](docs/exemplos/loja.html).
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-construir.webp">
   <img src="docs/img/vitrine/construir.webp" alt="Build mode: on the left, a request for a clothing shop system and buttons to view, open or undo; on the right, the finished system with sales, charts and stock." width="100%">
-</picture>
-
-## Ask a team
-
-Each agent reads the project and answers its own part, side by side. The **Maestro** splits the request, and `@Name` calls just one.
-
-<picture>
-  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-equipe.webp">
-  <img src="docs/img/vitrine/equipe.webp" alt="Conversation in the green Aurora theme: Reviewer and Security answer side by side. On the right, the quota of each account, automations and PC usage." width="100%">
 </picture>
 
 ## Set a goal and a limit
@@ -112,17 +126,17 @@ There are seven themes and four accent colors. Here is the same screen in Orkaze
 
 1. **Download** the installer from [Releases](https://github.com/yStaruck/orkazen/releases/latest). It does not ask for administrator rights.
 2. **Check** the SHA-256 published with it, then open it. The installer is not digitally signed yet, so Windows may warn you.
-3. **Connect** an agent: Claude Code, Codex, Antigravity or a local model through Ollama. To change code, install Git too.
+3. **Connect** an agent: Claude Code, Codex, Antigravity or the **free AI on your PC**, which Orkazen downloads with one click (2.9 GB for 8 GB of memory, 5.7 GB for 16 GB). To change code, install Git too.
 
 ## Before you use it
 
-- **This is a preview.** Tasks and goals were tested with real Claude and Codex accounts on small projects. ACP agents only with a simulated one, and several accounts without a second real one. Run your project's tests before you accept.
+- **This is a preview.** Tasks and goals were tested with real Claude and Codex accounts on small projects. ACP agents only with a simulated one, and several accounts without a second real one. Voice has not been tried with many microphones and rooms yet. Run your project's tests before you accept.
 - **A Git copy is not a sandbox**, and in build mode the agent writes straight into the project folder. Agents run with your Windows account. Use it on projects you trust.
 - **External agents send data** to their providers and may charge you. The app history stays on your PC. To continue a conversation, Claude and Codex also save the session there; turn it off under **Preferências → Agentes**.
 - **The app does not read or show your passwords.** You sign in with each agent's official tool. There is no telemetry: on start, it only checks GitHub for a new version.
 
 <div align="center">
 
-[Report a problem](https://github.com/yStaruck/orkazen/issues) · [Releases](https://github.com/yStaruck/orkazen/releases) · [Terms of use](EULA.txt)
+[What leaves your PC (Portuguese)](CONFIANCA.md) · [Report a problem](https://github.com/yStaruck/orkazen/issues) · [Releases](https://github.com/yStaruck/orkazen/releases) · [Terms of use](EULA.txt)
 
 </div>

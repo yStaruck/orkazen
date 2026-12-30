@@ -4,10 +4,11 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/vitrine/m-titulo-pt-dark.svg">
   <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-titulo-pt-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/vitrine/titulo-pt-dark.svg">
-  <img src="docs/img/vitrine/titulo-pt-light.svg" alt="Orkazen. Vários agentes de código. Você decide o que entra." width="830">
+  <img src="docs/img/vitrine/titulo-pt-light.svg" alt="Orkazen. Seu time de agentes numa conversa só." width="830">
 </picture>
 
-Claude, Codex e modelos do seu PC no mesmo projeto, com as contas que você já tem.
+Eles constroem, conferem o trabalho um do outro e vigiam o que importa. Você manda.<br>
+Funciona com Claude, Codex e modelos gratuitos do seu PC, até sem nenhuma assinatura.
 
 <a href="https://github.com/yStaruck/orkazen/releases/latest"><img src="docs/img/vitrine/baixar-pt.svg" alt="Baixar para Windows" height="58"></a>
 
@@ -15,29 +16,42 @@ Prévia gratuita · Windows 10 e 11 · sem cadastro · [English](README.en.md)
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-inicio.webp">
-  <img src="docs/img/vitrine/inicio.webp" alt="Tela inicial do Orkazen no tema azul: projetos recentes à esquerda e três caminhos no centro, conversar sobre um projeto, nova tarefa e dividir entre agentes." width="100%">
+  <img src="docs/img/vitrine/inicio.webp" alt="Tela inicial do Orkazen no tema Nebulosa, ameixa: projetos recentes à esquerda e três caminhos no centro, conversar com a equipe, nova tarefa e dividir entre agentes." width="100%">
 </picture>
 
 </div>
 
+## Um grupo em que nem todo mundo fala
+
+Monte a equipe e escreva como numa conversa. Responde quem entende do assunto, um passa a palavra ao outro, e cada integrante tem rosto, nome e cor. Se um **discorda**, o motivo aparece e quem decide é você. `@Nome` chama um; `@todos`, todos.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-equipe.webp">
+  <img src="docs/img/vitrine/equipe.webp" alt="Grupo no tema azul: Código corrige uma soma e passa a palavra; Revisor discorda, com os botões Pedir correção a Código e Manter como está. À direita, contas e vigias." width="100%">
+</picture>
+
+## Alguém de olho, sem gastar tokens
+
+Escreva **"avise se meusite.com cair"**. O **Vigia** observa sites, páginas, feeds, arquivos, logs e testes sem usar IA. Quando algo muda, ele avisa. Se você quiser, o modelo do seu PC resume de graça ou alguém da equipe prepara a resposta. Nada é enviado por ele.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-vigia.webp">
+  <img src="docs/img/vitrine/vigia.webp" alt="Vigia no tema Aurora, verde: a página de avaliações da loja mudou, e o modelo do PC resume a novidade e sugere uma resposta para o cliente." width="100%">
+</picture>
+
+## Fale com a equipe
+
+Dite a mensagem ou toque em **Ligar** e converse. A resposta vem em voz alta, cada integrante com o seu tom, e você pode interromper. A transcrição roda no seu computador, e o áudio não sai dele.
+
 ## Peça e abra pronto
 
-Em **Construir**, o agente cria os arquivos no projeto e a página aparece ao lado da conversa. Se algo falhar, **Pedir conserto** já escreve o pedido, e **Desfazer** volta tudo ao que era. Projetos com servidor próprio, como Vite, rodam ali mesmo com **Ligar o projeto**, depois de mostrar o comando.
+Em **Construir**, o agente cria os arquivos no projeto e a página aparece ao lado da conversa. Se algo falhar, **Pedir conserto** já escreve o pedido, e **Desfazer** volta tudo ao que era.
 
 Este sistema de loja saiu de **um único pedido**, em 9 minutos, com o Claude: caixa, estoque, clientes, relatórios, planilha e backup. [Baixe e abra no navegador](docs/exemplos/loja.html).
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-construir.webp">
   <img src="docs/img/vitrine/construir.webp" alt="Construir no tema Grafite: à esquerda, o pedido de um sistema para loja de roupas e os botões Ver, Abrir, Abrir pasta e Desfazer; à direita, o sistema pronto, com vendas, gráficos e estoque." width="100%">
-</picture>
-
-## Pergunte a uma equipe
-
-Cada agente lê o projeto e responde na sua parte, lado a lado. O **Maestro** divide o pedido, e `@Nome` chama só um.
-
-<picture>
-  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-equipe.webp">
-  <img src="docs/img/vitrine/equipe.webp" alt="Conversa no tema Aurora, verde: Revisor e Segurança respondem lado a lado. À direita, a cota de cada conta, as automações e o uso do PC." width="100%">
 </picture>
 
 ## Dê uma meta e um limite
@@ -91,7 +105,8 @@ São sete temas e quatro cores de destaque. Aqui, a mesma tela em Orkazen, Auror
 - **Conversa contínua:** no pedido seguinte, Claude e Codex lembram do que já foi dito na tarefa.
 - **Várias tarefas:** até seis ao mesmo tempo, para comparar e ficar com a melhor.
 - **Outros agentes:** adicione os que falam ACP, como Gemini CLI, OpenCode ou Goose.
-- **Sem internet:** converse e construa com um modelo que roda no seu PC.
+- **Sem internet e sem assinatura:** a equipe inteira pode trabalhar com um modelo que roda no seu PC.
+- **Registro:** exporte quem pediu, quem fez, o que mudou e o que você decidiu, em Markdown ou JSON.
 - **Automações:** um pedido de leitura no horário escolhido, ou quando um PR abrir ou um teste falhar no GitHub.
 - **Tarefas guardadas:** feche o app e continue de onde parou.
 - **Do celular:** acompanhe e comece tarefas pelo navegador. Vem desligado e exige pareamento.
@@ -112,17 +127,17 @@ São sete temas e quatro cores de destaque. Aqui, a mesma tela em Orkazen, Auror
 
 1. **Baixe** o instalador em [Releases](https://github.com/yStaruck/orkazen/releases/latest). Ele não pede administrador.
 2. **Confira** o SHA-256 publicado com ele e abra. O instalador ainda não tem assinatura digital, então o Windows pode avisar.
-3. **Conecte** um agente: Claude Code, Codex, Antigravity ou um modelo local pelo Ollama. Para mudar código, instale também o Git.
+3. **Conecte** um agente: Claude Code, Codex, Antigravity ou a **IA grátis do seu PC**, que o Orkazen baixa com um clique (2,9 GB para PCs com 8 GB de memória, 5,7 GB para 16 GB). Para mudar código, instale também o Git.
 
 ## Antes de usar
 
-- **É uma prévia.** Tarefas e metas foram testadas com Claude e Codex reais em projetos pequenos. Agentes ACP, só com um agente simulado, e várias contas, sem uma segunda conta real. Rode os testes do seu projeto antes de aceitar.
+- **É uma prévia.** Tarefas e metas foram testadas com Claude e Codex reais em projetos pequenos. Agentes ACP, só com um agente simulado, e várias contas, sem uma segunda conta real. A voz ainda não passou por microfones e salas variados. Rode os testes do seu projeto antes de aceitar.
 - **A cópia Git não é uma sandbox**, e em Construir o agente escreve direto na pasta do projeto. Os agentes rodam com a sua conta do Windows. Use em projetos de confiança.
 - **Agentes externos enviam dados** aos provedores deles e podem cobrar. O histórico do app fica no seu PC. Para continuar a conversa, o Claude e o Codex também gravam a sessão nele; dá para desligar em **Preferências → Agentes**.
 - **O app não lê nem mostra suas senhas.** O login é na ferramenta oficial de cada agente. Não há telemetria: ao abrir, ele só consulta no GitHub se há versão nova.
 
 <div align="center">
 
-[Relatar um problema](https://github.com/yStaruck/orkazen/issues) · [Versões](https://github.com/yStaruck/orkazen/releases) · [Contrato de uso](EULA.txt)
+[O que sai do seu PC](CONFIANCA.md) · [Relatar um problema](https://github.com/yStaruck/orkazen/issues) · [Versões](https://github.com/yStaruck/orkazen/releases) · [Contrato de uso](EULA.txt)
 
 </div>
