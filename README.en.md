@@ -39,6 +39,19 @@ Write, in Portuguese, **"avise se meusite.com cair"** (tell me if my site goes d
   <img src="docs/img/vitrine/vigia.webp" alt="Watcher in the green Aurora theme: the shop reviews page changed, and the local model sums it up and drafts a reply to the customer." width="100%">
 </picture>
 
+## Something broke? The team is already on it
+
+In **Plantão** (on call), a watcher's alert becomes a case. If there is an AI on your PC, it filters the alert for free. One agent proposes the fix and another checks it. You see the change, line by line, and approve it or not. **No file changes before your click.** Then the watcher checks again, and only then the case closes.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-plantao.webp">
+  <img src="docs/img/vitrine/plantao.webp" alt="On-call case in the blue theme: the shop is down, and the case shows its steps, noticed, filtered, proposed, checked and your decision, the line going out and the one coming in, and buttons to approve the fix or dismiss it." width="100%">
+</picture>
+
+## Ask in your own words
+
+Search for **"when is delivery free?"** and find the file about shipping costs, even with no word in common. If the team already answered that in another conversation, Orkazen shows you the answer **before you pay for the question again**. The search runs on your PC, with no account, and offline once downloaded (121 MB).
+
 ## Talk to the team
 
 Dictate a message or press **Ligar** (call) and talk, in Portuguese. Answers are read aloud, each teammate in its own tone, and you can interrupt. Transcription runs on your computer and the audio never leaves it.
@@ -53,6 +66,10 @@ This shop system came out of **a single request**, in 9 minutes, with Claude: ch
   <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-construir.webp">
   <img src="docs/img/vitrine/construir.webp" alt="Build mode: on the left, a request for a clothing shop system and buttons to view, open or undo; on the right, the finished system with sales, charts and stock." width="100%">
 </picture>
+
+## Not sure what to ask? Start from a ready one
+
+The home screen has seven starting points: a Flutter phone app, a sales page, a system for your business, customer replies, a week of content, a security review and reverse engineering of a program you own. Answer one or two questions, the right team is set up, and the request waits for your review.
 
 ## Set a goal and a limit
 
@@ -105,7 +122,8 @@ There are seven themes and four accent colors. Here is the same screen in Orkaze
 - **Continuous conversation:** on the next request, Claude and Codex remember what was said in the task.
 - **Several tasks:** up to six at once, to compare and keep the best.
 - **Other agents:** add the ones that speak ACP, such as Gemini CLI, OpenCode or Goose.
-- **Offline:** talk to a model that runs on your PC.
+- **Offline, no subscription:** the whole team can work with a model that runs on your PC. It gets the parts of the project related to your question.
+- **Your week:** the home screen counts how many checks and answers were free and how many used a paid account.
 - **Automations:** a read-only request at the time you choose, or when a PR opens or a test fails on GitHub.
 - **Saved tasks:** close the app and pick up where you left off.
 - **From your phone:** follow and start tasks in the browser. It is off by default and requires pairing.

@@ -1,6 +1,6 @@
 # O que fica no seu PC e o que sai dele
 
-Vale para o Orkazen 0.9.0. Escrito para quem vai decidir se a equipe pode usar.
+Vale para o Orkazen 0.10.0. Escrito para quem vai decidir se a equipe pode usar.
 
 ## Em uma tabela
 
@@ -13,6 +13,8 @@ Vale para o Orkazen 0.9.0. Escrito para quem vai decidir se a equipe pode usar.
 | Senhas e login | na ferramenta oficial de cada agente | o Orkazen não lê nem mostra |
 | Áudio do microfone | só na memória, durante a fala | não; o texto segue como uma mensagem digitada |
 | Regras e avisos do Vigia | no perfil do app, em texto simples | só as visitas aos endereços que você mandou vigiar |
+| Índice da busca por sentido | no perfil do app: só números e identificadores dos arquivos do projeto, sem o texto; conversas não são gravadas nele | não |
+| Texto de um aviso, quando a regra chama um agente ou o Plantão | na conversa do caso | sim, para o provedor do agente escolhido; com "Só avisar" ou "Resumir com o modelo do PC", não |
 | Registro exportado | em Documentos, sem cifra | só se você compartilhar |
 
 Não há telemetria, anúncio nem conta do Orkazen. A IA grátis, a voz e o Python do Vigia são baixados uma vez, só com o seu clique, do GitHub, do Hugging Face, do registro do Ollama e do python.org. Ao abrir, o app consulta no GitHub se há versão nova; dá para desligar em Preferências.

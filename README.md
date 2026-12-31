@@ -39,6 +39,19 @@ Escreva **"avise se meusite.com cair"**. O **Vigia** observa sites, páginas, fe
   <img src="docs/img/vitrine/vigia.webp" alt="Vigia no tema Aurora, verde: a página de avaliações da loja mudou, e o modelo do PC resume a novidade e sugere uma resposta para o cliente." width="100%">
 </picture>
 
+## Quebrou? A equipe já está nisso
+
+Em **Plantão**, o aviso do Vigia vira um caso. Se houver IA no seu PC, ela filtra de graça. Um agente propõe o conserto e outro confere. Você vê a mudança, linha por linha, e aprova ou não. **Nada muda nos arquivos antes do seu clique.** Depois, o Vigia confere de novo e só então fecha o caso.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-plantao.webp">
+  <img src="docs/img/vitrine/plantao.webp" alt="Plantão no tema azul: a loja saiu do ar, e o caso mostra as etapas percebeu, triou, propôs, conferiu e você decide, a linha que sai e a que entra, e os botões Aprovar conserto e Dispensar." width="100%">
+</picture>
+
+## Pergunte com as suas palavras
+
+Procure **"quando o frete fica grátis?"** e ache o arquivo que fala de transporte, mesmo sem uma palavra igual. Se a equipe já respondeu isso em outra conversa, o Orkazen mostra a resposta **antes de você gastar com a pergunta de novo**. A busca roda no seu PC, sem conta e sem internet depois de baixada (121 MB).
+
 ## Fale com a equipe
 
 Dite a mensagem ou toque em **Ligar** e converse. A resposta vem em voz alta, cada integrante com o seu tom, e você pode interromper. A transcrição roda no seu computador, e o áudio não sai dele.
@@ -53,6 +66,10 @@ Este sistema de loja saiu de **um único pedido**, em 9 minutos, com o Claude: c
   <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-construir.webp">
   <img src="docs/img/vitrine/construir.webp" alt="Construir no tema Grafite: à esquerda, o pedido de um sistema para loja de roupas e os botões Ver, Abrir, Abrir pasta e Desfazer; à direita, o sistema pronto, com vendas, gráficos e estoque." width="100%">
 </picture>
+
+## Não sabe o que pedir? Já está pronto
+
+A tela inicial traz sete começos: app de celular em Flutter, página de vendas, sistema para o seu negócio, respostas para clientes, semana de conteúdo, revisão de segurança e engenharia reversa de um programa seu. Você responde a uma ou duas perguntas, a equipe certa é montada e o pedido espera a sua revisão.
 
 ## Dê uma meta e um limite
 
@@ -105,7 +122,8 @@ São sete temas e quatro cores de destaque. Aqui, a mesma tela em Orkazen, Auror
 - **Conversa contínua:** no pedido seguinte, Claude e Codex lembram do que já foi dito na tarefa.
 - **Várias tarefas:** até seis ao mesmo tempo, para comparar e ficar com a melhor.
 - **Outros agentes:** adicione os que falam ACP, como Gemini CLI, OpenCode ou Goose.
-- **Sem internet e sem assinatura:** a equipe inteira pode trabalhar com um modelo que roda no seu PC.
+- **Sem internet e sem assinatura:** a equipe inteira pode trabalhar com um modelo que roda no seu PC. Ele recebe os trechos do projeto ligados à pergunta.
+- **Conta da semana:** a tela inicial mostra quantas checagens e respostas saíram de graça e quantas usaram conta paga.
 - **Registro:** exporte quem pediu, quem fez, o que mudou e o que você decidiu, em Markdown ou JSON.
 - **Automações:** um pedido de leitura no horário escolhido, ou quando um PR abrir ou um teste falhar no GitHub.
 - **Tarefas guardadas:** feche o app e continue de onde parou.
@@ -127,7 +145,7 @@ São sete temas e quatro cores de destaque. Aqui, a mesma tela em Orkazen, Auror
 
 1. **Baixe** o instalador em [Releases](https://github.com/yStaruck/orkazen/releases/latest). Ele não pede administrador.
 2. **Confira** o SHA-256 publicado com ele e abra. O instalador ainda não tem assinatura digital, então o Windows pode avisar.
-3. **Conecte** um agente: Claude Code, Codex, Antigravity ou a **IA grátis do seu PC**, que o Orkazen baixa com um clique (2,9 GB para PCs com 8 GB de memória, 5,7 GB para 16 GB). Para mudar código, instale também o Git.
+3. **Conecte** um agente: Claude Code, Codex, Antigravity ou a **IA grátis do seu PC**, que o Orkazen baixa com um clique (2,9 GB para PCs com 8 GB de memória, 5,7 GB para 16 GB, que também cria arquivos). Alguns antivírus retiram o motor dela por engano; se acontecer, o app explica o que fazer. Para mudar código, instale também o Git.
 
 ## Antes de usar
 
@@ -138,6 +156,6 @@ São sete temas e quatro cores de destaque. Aqui, a mesma tela em Orkazen, Auror
 
 <div align="center">
 
-[O que sai do seu PC](CONFIANCA.md) · [Relatar um problema](https://github.com/yStaruck/orkazen/issues) · [Versões](https://github.com/yStaruck/orkazen/releases) · [Contrato de uso](EULA.txt)
+[Guia de uso](docs/GUIA.md) · [O que sai do seu PC](CONFIANCA.md) · [Relatar um problema](https://github.com/yStaruck/orkazen/issues) · [Versões](https://github.com/yStaruck/orkazen/releases) · [Contrato de uso](EULA.txt)
 
 </div>
